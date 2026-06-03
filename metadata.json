@@ -1,0 +1,6 @@
+{
+  "name": "Cafetería moonfe",
+  "description": "Página web elegante, interactiva y moderna para la cafetería premium nocturna moonfe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
